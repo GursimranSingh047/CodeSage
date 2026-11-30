@@ -1,6 +1,6 @@
 """Module 3 — context extraction (design.md 2.2 and 4.1).
 
-Two responsibilities:
+Two responsibilities
 
 1. AST context: parse the flagged file with tree-sitter, find the smallest
    node containing the flagged line, and walk up parents until a
