@@ -1,6 +1,6 @@
 # CodeSage
 
-**An autonomous AI agent that audits, explains, and fixes security vulnerabilities in your codebase.**
+An autonomous AI agent that audits, explains, and fixes security vulnerabilities in your codebase.
 
 CodeSage clones a repository, runs static analysis (Semgrep, Bandit, Gitleaks), uses an LLM to triage findings into real vulnerabilities vs. false positives, generates code patches, verifies those patches in an isolated Docker sandbox, and opens GitHub pull requests — with minimal human intervention.
 
